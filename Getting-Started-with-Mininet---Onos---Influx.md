@@ -68,6 +68,14 @@ bazel build onos
 The above command will create a local installation from the onos.tar.gz file (re-building it if necessary) and will start the ONOS server in the background. 
 
 ## Code Time!
+
+### Run ONOS
+
+```consoler
+bazel run onos-local -- clean debug
+# 'clean' to delete all previous running status
+# 'debug' to enable remote debugging
+```
 Once the ONOS server start running attach to the ONOS CLI console, run:
 ```consoler
 $ tools/test/bin/onos localhost
