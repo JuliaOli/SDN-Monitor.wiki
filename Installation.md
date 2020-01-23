@@ -1,4 +1,4 @@
-# Getting Started with Mininet + Onos + Influx
+# Getting your monitor started with Mininet + Onos + Influx + Grafana
 
 First step is to make sure that you are running with python 3, therefor we can simply run a python virtual environment. Virtualenv, a simple and powerful tool that allows you to create isolated Python development environments, that is, makes it possible to use multiple libraries in the same environment without conflicts between them.
 
